@@ -12,7 +12,6 @@ The project covers the full workflow:
 6. Train and compare regression models.
 7. Evaluate on a later time period to avoid using future data to predict the past.
 
-> **Important:** This is a learning project using historical public pickup records. It is not an official Uber forecasting system. The source data is historical and does not include every factor that affects demand, such as weather, events, pricing, or driver availability.
 
 ## Dataset
 
@@ -22,8 +21,6 @@ Use the FiveThirtyEight Uber TLC FOIL Response dataset:
 - Download the CSV files from the repository and place them in `data/raw/`.
 - The expected columns are `Date/Time`, `Lat`, `Lon`, and `Base`.
 
-You can also use the official NYC TLC trip record portal, but note that TLC records cover different taxi/for-hire vehicle types and are not all Uber trips:
-https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page
 
 ## Project structure
 
